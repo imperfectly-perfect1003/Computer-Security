@@ -1,0 +1,72 @@
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║         SMS PHISHING DETECTION - COMPLETE TRAINING REPORT               ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+Date: 2025-12-18 07:04:40
+
+DATASET INFO
+──────────────────────────────────────────────────
+Total Samples: 8228
+Legitimate: 6693 (81.3%)
+Phishing: 1535 (18.7%)
+
+FEATURE EXTRACTION
+──────────────────────────────────────────────────
+TF-IDF Features: 10000 features
+Sequence Length: 100
+Train Samples (after SMOTE): 10708
+Test Samples: 1646
+
+MODELS TRAINED
+──────────────────────────────────────────────────
+Classical ML:
+  1. Logistic Regression
+  2. Linear SVM
+  3. Random Forest
+  4. XGBoost
+
+Deep Learning (Novel):
+  5. BiLSTM
+  6. Attention-BiLSTM ⭐
+  7. Hybrid CNN-BiLSTM-Attention ⭐
+  8. Transformer ⭐
+  9. TextCNN ⭐
+
+Transformer-based:
+  10. DistilBERT ⭐
+
+Ensemble:
+  11. Advanced Stacking (RF+XGB+LightGBM+GBM)
+  12. Hybrid Deep-ML Ensemble ⭐
+
+(⭐ = Novel contribution)
+
+BEST MODEL: HYBRID-ENSEMBLE
+──────────────────────────────────────────────────
+Accuracy: 99.39%
+Precision: 99.67%
+Recall: 97.07%
+F1 Score: 98.35%
+ROC AUC: 99.53%
+
+TOP 5 MODELS
+──────────────────────────────────────────────────
+1. Hybrid-Ensemble: F1=0.9835, AUC=0.9953
+2. Hybrid-CNN-BiLSTM: F1=0.9835, AUC=0.9953
+3. TextCNN: F1=0.9751, AUC=0.9932
+4. Transformer: F1=0.9708, AUC=0.9946
+5. DistilBERT: F1=0.9703, AUC=0.9941
+
+FILES SAVED
+──────────────────────────────────────────────────
+Classical Models: models/classical/
+Deep Models: models/deep/, models/advanced/
+BERT Models: models/bert/
+Ensemble Models: models/ensemble/
+Results: results/
+Plots: results/plots/
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║                        ✅ TRAINING COMPLETE!                             ║
+╚══════════════════════════════════════════════════════════════════════════╝
